@@ -1,0 +1,13 @@
+# Checkpoint file (used for resume)
+checkpoint.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+nul
